@@ -1,0 +1,73 @@
+# CannaIDE .gitignore
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+env/
+.env
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+out/
+*.exe
+*.dmg
+*.deb
+*.rpm
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# API Keys (NEVER commit)
+.env.local
+.env.production
+config/api-keys.json
+secrets/
+
+# AI Model Cache
+.ai-cache/
+models/
+*.model
+
+# Cannabis Data (may contain sensitive facility info)
+facility-configs/
+cultivation-data/
+compliance-logs/
+
+# Platform specific
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Testing
+coverage/
+.pytest_cache/
+test-results/
+
+# Documentation builds
+docs/_build/
+docs/site/
+
+# Cannabis MCP Server data
+mcp-data/
+equipment-configs/
+
+# Agent logs and memory
+agent-logs/
+agent-memory/
+.agent-cache/
